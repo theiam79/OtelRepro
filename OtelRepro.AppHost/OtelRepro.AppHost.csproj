@@ -1,0 +1,22 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>488df325-068e-4326-8243-85e49702f852</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Azure.AppConfiguration" Version="13.1.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.KeyVault" Version="13.1.0" />
+    <PackageReference Include="CommunityToolkit.Aspire.Hosting.OpenTelemetryCollector" Version="13.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OtelRepro.ApiService\OtelRepro.ApiService.csproj" />
+    <ProjectReference Include="..\OtelRepro.Web\OtelRepro.Web.csproj" />
+  </ItemGroup>
+
+</Project>
